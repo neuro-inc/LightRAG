@@ -65,7 +65,7 @@
       "x-is-configurable": true,
       "x-meta-type": "inline",
       "x-title": "HTTP API",
-      "x-type": "OpenAICompatibleEmbeddingsRestAPI"
+      "x-type": "HttpApi"
     },
     "ServiceAPI_HttpApi_": {
       "properties": {
@@ -109,7 +109,7 @@
       "x-is-configurable": true,
       "x-meta-type": "inline",
       "x-title": "Service APIs",
-      "x-type": "ServiceAPI[GrpcAPI]"
+      "x-type": "ServiceAPI[HttpApi]"
     },
     "ServiceAPI_WebApp_": {
       "properties": {
@@ -153,7 +153,7 @@
       "x-is-configurable": true,
       "x-meta-type": "inline",
       "x-title": "Service APIs",
-      "x-type": "ServiceAPI[GrpcAPI]"
+      "x-type": "ServiceAPI[WebApp]"
     },
     "WebApp": {
       "properties": {
@@ -226,7 +226,7 @@
       "x-is-configurable": true,
       "x-meta-type": "inline",
       "x-title": "HTTP API",
-      "x-type": "OpenAICompatibleEmbeddingsRestAPI"
+      "x-type": "WebApp"
     }
   },
   "description": "LightRAG outputs.",
